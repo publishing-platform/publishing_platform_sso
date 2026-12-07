@@ -39,5 +39,5 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rspec-rails", "~> 8"
   spec.add_development_dependency "sqlite3", "~> 2.1"
   spec.add_development_dependency "timecop", "~> 0.9"
-  spec.add_development_dependency "webmock", "~> 3.24"
+  spec.add_development_dependency "webmock", "~> 4.1"
 end
